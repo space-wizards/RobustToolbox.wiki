@@ -37,4 +37,4 @@ An entity template defines the following things:
 
 <sup>*: optional fields</sup>
 
-Components have one specific field, `type`, which is the type of that component. Unlike the class field, these are simple strings and they are assigned through an attribute on the component itself. 
+Components have one specific field, `type`, which is the type of that component. Unlike the class field, these are simple strings and they are assigned through an attribute on the component itself. All other attributes on a list of components is for providing data to the component.
