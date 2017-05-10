@@ -1,16 +1,16 @@
 # Concepts
 There are 3 concepts of Positions.
 
- - Pixel
- - Screen (viewport)
- - World (aka tile)
-
+ - World
+ - Tile
+ - Screen
 
 ## Description
-Pixel is the specific pixel from the top left of the world, to the bottom right of the world, ignoring the viewport.
-Screen is the pixel position on the world starting at the top left of the viewport, extending to the bottom right of the viewport.
-World is specific tile within the world, this seems to start from 0,0 at the centre.
+World is the specific pixel from the center (0, 0), to the bottom right of the world, ignoring the viewport.
 
+Tile is specific tile within the world, this seems to start from 0,0 at the centre, it will round to the nearest int and will reference the tile the point is within.
+
+Screen is the pixel position on the world starting at the top left of the viewport, extending to the bottom right of the viewport.
 
 ## Modules
 
