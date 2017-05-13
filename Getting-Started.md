@@ -1,12 +1,13 @@
 # Running the Game
 
 1. Download the .zip file from GitHub, and extract it to anywhere on your computer
-2. Open the "Resources" folder, then run "buildResourcePack.bat"
-3. Open "SpaceStation14.sln" using Microsoft Visual Studio (you can get the Community Version for free from Microsoft)
-4. Once it's open, right click "Solution 'SpaceStation14' (14 projects)" in the Solution Explorer on the right side of the window
-5. Choose "Build Solution" (the top option) - there should not be any errors
-6. Once that's finished, run "runserver.bat" then "runclient.bat"
+2. Open the _"Resources"_ folder, then run _"buildResourcePack.bat"_
+3. Open _"SpaceStation14.sln"_ using Microsoft Visual Studio (you can get the Community Version for free from Microsoft)
+4. Once it's open, right click _"Solution 'SpaceStation14' (14 projects)"_ in the Solution Explorer on the right side of the window
+5. Choose _"Build Solution"_ (the top option) - there should not be any errors
+6. Once that's finished, run _"runserver.bat"_ then _"runclient.bat"_
+
 
 # Contributing to Development
 
-Join irc.rizon.net#spacebus for an invite to Discord, or just talk via the IRC. Maybe someday there will be detailed instructions here on this page, but probably not.
+Join irc.rizon.net#spacebus for an invite to Discord, or just talk via the IRC. As development is still in the early stages, there are few set-in-stone procedures and none worth setting in stone on this page. Talk to current developers or track the issues to find out what needs to be done.
