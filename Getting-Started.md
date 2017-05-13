@@ -1,6 +1,6 @@
 # Running the Game
 
-1. Download the .zip file from GitHub, and extract it to anywhere on your computer
+1. Download the .zip file or clone from GitHub (if you're reading this you should probably download the .zip file - extract it anywhere on your computer)
 2. Open the _"Resources"_ folder, then run _"buildResourcePack.bat"_
 3. Open _"SpaceStation14.sln"_ using Microsoft Visual Studio (you can get the Community Version for free from Microsoft)
 4. Once it's open, right click _"Solution 'SpaceStation14' (14 projects)"_ in the Solution Explorer on the right side of the window
