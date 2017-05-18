@@ -10,4 +10,4 @@
 
 # Contributing to Development
 
-Join irc.rizon.net#spacebus for an invite to Discord, or just talk via the IRC. As development is still in the early stages, there are few set-in-stone procedures and none worth immortalizing on this page. Talk to current developers or track the [Issues](https://github.com/space-wizards/space-station-14/issues) to find out what needs to be done.
+Join irc.rizon.net#spacebus or [Join us on Discord](https://discord.gg/t2jac3p), or just talk via the IRC. As development is still in the early stages, there are few set-in-stone procedures and none worth immortalizing on this page. Talk to current developers or track the [Issues](https://github.com/space-wizards/space-station-14/issues) to find out what needs to be done.
