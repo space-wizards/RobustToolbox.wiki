@@ -3,7 +3,7 @@ For now use your IDE to find TODO marks in the files or read through the [Issues
 ## Visual Studio
 View → Task List or `Ctrl + W, T`
 
-Here is a copy and paste of the current Task List. This list is subject to change frequently and is most likely out of date:
+Here is a copy and paste of the current Task List, some of the items may be vague. This list is subject to change frequently and is most likely out of date:
 * handle connection reset	[Here](https://github.com/space-wizards/space-station-14/blob/master/Lidgren.Network/NetConnection.cs)
 * Should this be HexNumber?	[Here](https://github.com/space-wizards/space-station-14/blob/master/Lidgren.Network/NetBigInteger.cs)
 * handle connection reset	[Here](https://github.com/space-wizards/space-station-14/blob/master/Lidgren.Network/NetConnection.cs)
