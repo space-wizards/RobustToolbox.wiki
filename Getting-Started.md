@@ -16,6 +16,7 @@
 * Check [Module Descriptions](https://github.com/space-wizards/space-station-14/wiki/Module-Descriptions) to get an idea of what each module does.
 * Reading through [Terms and Acronyms](https://github.com/space-wizards/space-station-14/wiki/Terms-and-Acronyms) will likely help you understand what is happening.
 * Check out the [Issues](https://github.com/space-wizards/space-station-14/issues) page to find something you think you can fix.
+* Search for [TODOs](https://github.com/space-wizards/space-station-14/wiki/TODO-Task-List) in the code.
 * Development is still in the early stages, there are few set-in-stone procedures and none worth immortalizing on this page. 
 
 Right now the most important thing is keeping our momentum up. If you can make any progress on the game that is great.
