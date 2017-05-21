@@ -1,3 +1,5 @@
+**NOTE**: this is an old document. It's here for reference but it does not reflect where we want the engine to go.
+
 # Concepts
 There are 3 concepts of Positions.
 
