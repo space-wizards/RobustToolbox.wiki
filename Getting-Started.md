@@ -12,10 +12,9 @@
 
 * Join `irc.rizon.net#spacebus` or [join us on Discord](https://discord.gg/t2jac3p). 
 * Talk to current developers in IRC/Discord.
-* See this [PiratePad]( http://piratepad.net/lOUcscmYpx) for a rough idea of what needs to be done.
+* Check out the [Waffle.io board](https://waffle.io/space-wizards/space-station-14) for current work and issues.
 * Check [Module Descriptions](https://github.com/space-wizards/space-station-14/wiki/Module-Descriptions) to get an idea of what each module does.
 * Reading through [Terms and Acronyms](https://github.com/space-wizards/space-station-14/wiki/Terms-and-Acronyms) will likely help you understand what is happening.
-* Check out the [Issues](https://github.com/space-wizards/space-station-14/issues) page to find something you think you can fix.
 * Search for [TODOs](https://github.com/space-wizards/space-station-14/wiki/TODO-Task-List) in the code.
 * Check out [SonarQube](https://sonarqube.com/dashboard?id=ss14) and see what it's complaining about.
 * Development is still in the early stages, there are few set-in-stone procedures and none worth immortalizing on this page. 
