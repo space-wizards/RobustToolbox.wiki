@@ -1,7 +1,7 @@
 # Running the "Game"
 
 1. Download the .zip file or clone from GitHub (if you're reading this you should probably download the .zip file - extract it anywhere on your computer).
-1. Install [Python](https://www.python.org/). Open the _"Resources"_ folder, then run _"buildResourcePack.py"_.
+1. Install [Python](https://www.python.org/), version 3.5 or higher. Open the _"Resources"_ folder, then run _"buildResourcePack.py"_.
 1. Open _"SpaceStation14.sln"_ using [Microsoft Visual Studio](https://www.visualstudio.com/vs/) (Community Edition is free).
 1. Once it's open, right click _"Solution 'SpaceStation14' (14 projects)"_ in the Solution Explorer on the right side of the window.
 1. Choose _"Build Solution"_ (the top option) - there should not be any errors.
