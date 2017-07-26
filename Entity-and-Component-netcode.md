@@ -138,4 +138,3 @@ They're mostly identical except for one difference, the latter only sends to one
 
 How do you use it? Simple. You call it, give it the component, reliability (I recommend `NetDeliveryMethod.ReliableUnordered` unless you want to have your messages go missing at random) and a list of arguments.
 The virtual method `HandleNetworkMessage(IncomingEntityComponentMessage message, NetConnection client)` will then be called on the receiving end, with `message.MessageParameters` being an `object[]` made out of the `params object[] messageParams`.
-**
