@@ -3,7 +3,7 @@
 The entity netcode is the system that synchronizes the client and server. If you move around everybody has to obviously see it.
 When talking about entity netcode, there are two important parts to the front-facing API: replication, and messaging.
 **Replication** is primarily sending variables and the alike from the server to clients. This only happens in one direction, it's always server to client, and all clients receive them. This is stuff like icon changes, movement, etc...
-**Messaging** is sending *events*. Where replication is for variables, events are effectively for method calls across the network. These can go in both directions, and if going from client to server, it can both be to *all* clients or specific ones.
+**Messaging** is sending *events*. Where replication is for variables, events are effectively for method calls across the network. These can go in both directions, and if going from server to client, it can both be to *all* clients or specific ones.
 
 # Preparations
 
