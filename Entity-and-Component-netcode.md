@@ -105,13 +105,11 @@ Server side should be done now. There's still a bit of client work to be done, h
 // CLIENT SIDE CODE.
 public override Type StateType => typeof(DooHickyComponentState);
 
-public override void HandleComponentState(dynamic state)
+public override void HandleComponentState(ComponentState state)
 {
-    // NOTE: the state is passed in as dynamic.
-    // The type is guaranteed to be correct as long as StateType is correct,
-    // But DO NOT use the weakly typed features of dynamic.
-    // ALWAYS cast immediately in some way or another.
-    DooHickyComponentState dooHickyState = state;
+    // Note: although the state is passed in as ComponentState,
+    // It will always be the same type as StateType, you can safely cast it.
+    var dooHickyState = (DooHickyComponentState)state;
     DoTheStuff = dooHickyState.DoTheStuff;
 }
 ```
