@@ -1,12 +1,44 @@
-# Running the "Game"
+Hi there, I see you're interested in SS14! This is the engine side of things. If you're looking at cool content like items and stuff, this is the wrong place to be! The actual content is in a separate repo [right here](https://github.com/space-wizards/space-station-14-content). This repo is still highly important, but it's not what most people will be looking for.
 
-1. Download the .zip file or clone from GitHub (if you're reading this you should probably download the .zip file - extract it anywhere on your computer).
-1. Install [Python](https://www.python.org/), version 3.5 or higher. Open the _"Resources"_ folder, then run _"buildResourcePack.py"_.
-1. Open _"SpaceStation14.sln"_ using [Microsoft Visual Studio 2017](https://www.visualstudio.com/vs/) (Community Edition is free).
-1. Once it's open, right click _"Solution 'SpaceStation14' (14 projects)"_ in the Solution Explorer on the right side of the window.
-1. Choose _"Build Solution"_ (the top option) - there should not be any errors.
-1. Once that's finished, run _"runserver.bat"_ then _"runclient.bat"_
-.
+# Getting set up.
+
+First you're gonna need some software:
+
+* [Git](https://git-scm.com/) or one of the [many](https://www.sourcetreeapp.com/) [third-party](http://www.syntevo.com/smartgit/) [UIs](https://desktop.github.com/) that make it easier to use.
+* [Python 3.5 or higher](https://www.python.org/).
+* A way to compile the code, your options are (all free):
+  * [Visual Studio 2017 **Community**](https://www.visualstudio.com/) on Windows. For a minimal install (Jesus it's large) you're gonna want the C# compiler, C# support, NuGet package manager, MSBuild and .NET 4.5.1 targeting components.
+  * [Visual Studio for Mac](https://docs.microsoft.com/en-us/visualstudio/mac/) on MacOS.
+  * [MonoDevelop](http://www.monodevelop.com/) on Linux
+  * Or if you want the lightweight option you can probably install [Mono](http://www.mono-project.com/) directly on all of those and use the command line.
+
+The only (sane) way to download the repo is through Git. **Even if you already know Git, read the section about submodule setup. Seriously.**
+
+If you chose to install a UI instead of Git directly you're on your own mostly, but search for some way to download or clone repos that takes in a URL. The URL is `https://github.com/space-wizards/space-station-14.git`
+
+If you're using git without GUI, you're gonna use the terminal. It's damn easy. If you're on Windows it probably installed a program "Git Bash". If you're on a Mac just use the built in "Terminal" app and if you're on Linux... you got this. Go into a nice directory to contain the project (like `~/Documents/Projects`) and run:
+
+```
+git clone https://github.com/space-wizards/space-station-14.git
+```
+
+**Not done yet though!**
+
+### Submodule Setup
+
+Because it's 2017 and Git submodules are still useless without extra tooling, you still need to do one last thing:
+
+Run `RUN_THIS.py` inside the repo with Python. Preferably from a terminal too. This should take a few seconds so if it instantly stops you probably aren't using Python 3.5+ or something.
+
+And with that you're done on getting the code!
+
+# Building & Running
+
+First you need to build the resource pack. To do this you need to run the Python script `buildResourcePack.py` with Python. **Note that it only works on Windows.** If you're not on Windows, ask on Discord or IRC for a built version of the pack. We're working on phasing this step out but it's not easy.
+
+Now you can get on to compiling the client and server! Use your flavor of IDE to open the solution file `SpaceStation14.sln` and hit build somewhere. Now, all IDEs have a quick and easy run button but the problem is that you need to run *both* the client and server, so you need to run one of those manually.
+
+To run them, you can just run `runclient.bat` and `runserver.bat` on Windows in the main project root. If you're on other operating systems, open a terminal and run `mono SS14.Client.exe` and `mono SS14.Server.exe` inside `bin/Client` and `bin/Server` respectively. Everything *should* work. 
 
 # Contributing to Development
 
