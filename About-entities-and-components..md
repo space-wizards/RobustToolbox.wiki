@@ -61,3 +61,28 @@ When an entity is spawned, initialization happens like this:
 5. `IEntity.PreInitialize()` is called.
 6. `IComponent.Initialize()` is called on every component.
 6. `IEntity.Initialize()` is called.
+
+# Components
+
+Components (`IComponent`) are the bits and bobs that do everything. Basically they're stored in a dictionary of `type -> IComponent`. They're pretty similar to Unity whatever.
+
+One important thing to note though is the way `IEntity.GetComponent<T>()` *works*:
+
+## Component Reference Types (How does `GetComponent<T>()` work?)
+
+*Unlike* Unity, the types you can use to get a component via `GetComponent<T>()` are not automatically figured out. SS14 uses a "component reference types" system.
+
+For a component to be retrievable by `GetComponent<T>()`, it *has* to explicitly register that it can be retrieved by this type. If a component implements `ISomeComponent` for example, it still cannot be retrieved by doing `GetComponent<ISomeComponent>()` unless it's registered as such.
+
+Why is this? Simple. It makes it possible to detect when these types are *overlapping*. Overlap is bad because it just causes bugs and is often a sign of bad design. If two components exist on an entity and both could be resolved by a `GetComponent<T>()` call, who would win? Will one be left in the dark and break as a result? It's too big of a can of worms.
+
+How are component reference types made? Simple:
+
+## Component Registration
+
+For a component to be useful, it has to be **registered**. This is done with a bunch of calls into the `IComponentFactory` IoC Dependency from some initialization location. Base-engine component registrations are registered inside the constructor of whatever `IComponentFactory` implementation is active (client vs. server).
+
+The relevant methods are:
+* `IComponentFactory.Register<T>()`: Registers the type `T` as a component. This creates a temporary instance of `T` and reads data like `IComponent.Name` from it. `T` is automatically a component reference type for, well, `T`.
+* `IComponentFactory.RegisterReference<TTarget, TInterface>()`: Registers `TInterface` to be a component reference type for type `TTarget`
+* `IComponentFactory.RegisterIgnore<>(string name)`: Registers a component as being "ignored". This means the component will not be instantiated or throw warnings due to not existing. This is useful to use on the client for example if the server has a component that the client doesn't, to prevent warnings about unknown components in a prototype.
