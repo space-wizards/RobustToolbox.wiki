@@ -52,3 +52,12 @@ Placement properties are this, no I can't provide better descriptions without di
 * `offset`: Offset added when placed or something?
 * `nodes`: Some sort of mounting point list? No clue sorry.
 
+# Entity Initialization
+
+When an entity is spawned, initialization happens like this:
+1. First, the entity is constructed.
+2. Every component is added to the entity, `IComponent.OnAdd()` is called on the components.
+3. `IEntity.LoadData()` is called.
+5. `IEntity.PreInitialize()` is called.
+6. `IComponent.Initialize()` is called on every component.
+6. `IEntity.Initialize()` is called.
