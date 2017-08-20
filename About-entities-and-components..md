@@ -56,7 +56,7 @@ Placement properties are this, no I can't provide better descriptions without di
 
 When an entity is spawned, initialization happens like this:
 1. First, the entity is constructed.
-2. Every component is added to the entity, `IComponent.OnAdd()` is called on the components.
+2. Every component is added to the entity, calling `IComponent.OnAdd()` then `IComponent.LoadParameters()` on each component.
 3. `IEntity.LoadData()` is called.
 5. `IEntity.PreInitialize()` is called.
 6. `IComponent.Initialize()` is called on every component.
@@ -75,6 +75,8 @@ One important thing to note though is the way `IEntity.GetComponent<T>()` *works
 For a component to be retrievable by `GetComponent<T>()`, it *has* to explicitly register that it can be retrieved by this type. If a component implements `ISomeComponent` for example, it still cannot be retrieved by doing `GetComponent<ISomeComponent>()` unless it's registered as such.
 
 Why is this? Simple. It makes it possible to detect when these types are *overlapping*. Overlap is bad because it just causes bugs and is often a sign of bad design. If two components exist on an entity and both could be resolved by a `GetComponent<T>()` call, who would win? Will one be left in the dark and break as a result? It's too big of a can of worms.
+
+It should be noted however, `GetComponents<T>()` (**note the plural**), which iterates over every component on the entity, does **not** use these reference types and simply checks if the component implements it at a type level.
 
 How are component reference types made? Simple:
 
