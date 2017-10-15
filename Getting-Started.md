@@ -36,7 +36,7 @@ And with that you're done on getting the code!
 
 First you need to build the resource pack. To do this you need to run the Python script `buildResourcePack.py` with Python. **Note that it only works on Windows.** If you're not on Windows, ask on Discord or IRC for a built version of the pack. We're working on phasing this step out but it's not easy.
 
-Now you can get on to compiling the client and server! Use your flavor of IDE to open the solution file `SpaceStation14.sln` and hit build somewhere. Now, all IDEs have a quick and easy run button but the problem is that you need to run *both* the client and server, so you need to run one of those manually.
+Now you can get on to compiling the client and server! Use your flavor of IDE to open the solution file `SpaceStation14.sln` and hit build somewhere. If you have a fresh install of Visual Studio, ensure the "Active Solution Platform" is set to `x86` under Build -> Configuration Manager. Now, all IDEs have a quick and easy run button but the problem is that you need to run *both* the client and server, so you need to run one of those manually.
 
 To run them, you can just run `runclient.bat` and `runserver.bat` on Windows in the main project root. If you're on other operating systems, open a terminal and run `mono SS14.Client.exe` and `mono SS14.Server.exe` inside `bin/Client` and `bin/Server` respectively. Everything *should* work. 
 
