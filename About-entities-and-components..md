@@ -56,7 +56,7 @@ Placement properties are this, no I can't provide better descriptions without di
 
 When an entity is spawned, initialization happens like this:
 1. First, the entity is constructed.
-2. Every component is added to the entity, calling `IComponent.OnAdd()` then `IComponent.LoadParameters()` on each component.
+2. Every component is added to the entity, calling `IComponent.LoadParameters()` then `IComponent.OnAdd()` on each component.
 3. `IEntity.LoadData()` is called.
 5. `IEntity.PreInitialize()` is called.
 6. `IComponent.Initialize()` is called on every component.
