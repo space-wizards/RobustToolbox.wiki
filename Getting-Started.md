@@ -50,7 +50,7 @@ Now you can get on to compiling the client and server! Use your flavor of IDE to
 * Check [Module Descriptions](https://github.com/space-wizards/space-station-14/wiki/Module-Descriptions) to get an idea of what each module does.
 * Reading through [Terms and Acronyms](https://github.com/space-wizards/space-station-14/wiki/Terms-and-Acronyms) will likely help you understand what is happening.
 * Search for [TODOs](https://github.com/space-wizards/space-station-14/wiki/TODO-Task-List) in the code.
-* Check out [SonarQube](https://sonarqube.com/dashboard?id=ss14) and see what it's complaining about.
+* Check out [SonarQube](https://sonarcloud.io/dashboard?id=ss14) and see what it's complaining about.
 * Development is still in the early stages, there are few set-in-stone procedures and none worth immortalizing on this page. 
 
 Right now the most important thing is keeping our momentum up. If you can make any progress on the game that is great.
