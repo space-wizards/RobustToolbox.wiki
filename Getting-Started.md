@@ -40,7 +40,12 @@ And with that you're done on getting the code!
 
 So, because we use Godot for the code, the first thing you need to do is open Godot, and tell it to import the `SS14.Client.Godot` project in the engine. At the bottom of the window, hit "Build Solution" under the "Mono" tab.
 
-Now you can get on to compiling the client and server! Use your flavor of IDE to open the solution file `SpaceStation14.sln` (`SpaceStation14Content.sln` if you're working with the content repo) and hit build somewhere. If you have a fresh install of Visual Studio, ensure the platform you're compiling for is set to `x64`. The quick & easy run button in say Visual Studio runs the *server*. To run the client you have to run it through Godot. If the Godot editor is still open you can just hit run in the top right (or F5) and it should all start up. If you don't want to keep Godot open all the time you can directly launch it by invoking the executable like this: `godot.windows.tools.64.mono.exe --path C:/full/path/to/SS14.Client.Godot`
+Now you can get on to compiling the client and server! Use your flavor of IDE to open the solution file `SpaceStation14.sln` (`SpaceStation14Content.sln` if you're working with the content repo) and hit build somewhere. If you have a fresh install of Visual Studio, ensure the platform you're compiling for is set to `x64`.
+
+To start the server, you want to launch `SS14.Server`, which you can do from your IDE. If you're using VS, it's probably being dumb and trying to start `SS14.Shared` with the big green run button. To fix that you need to right click the solution at the top of the solution explorer, hit properties and make sure the startup project is set to SS14.Server like so:
+![](https://i.imgur.com/Zo0IqjI.png)
+
+To run the client you have to run it through Godot. If the Godot editor is still open you can just hit run in the top right (or F5) and it should all start up. If you don't want to keep Godot open all the time you can directly launch it by invoking the executable like this: `godot.windows.tools.64.mono.exe --path C:/full/path/to/SS14.Client.Godot`
 
 # Contributing to Development
 
