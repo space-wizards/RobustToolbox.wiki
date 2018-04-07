@@ -11,6 +11,10 @@ First you're gonna need some software:
   * [Visual Studio for Mac](https://docs.microsoft.com/en-us/visualstudio/mac/) on MacOS.
   * [MonoDevelop](http://www.monodevelop.com/) on Linux
   * Or if you want the lightweight option you can probably install [Mono](http://www.mono-project.com/) directly on all of those and use the command line.
+* Godot 3 **with Mono support**. Official 3.0.1 is enough, but there's mono sync issues you might have. I recommend our own personal copy of Godot 3.1:
+  * [Windows](https://builds.spacestation14.io/ss14_builds/Godot_Windows.zip)
+  * macOS: bug me to finish this when I'm not behind a 2008 Macbook Pro.
+  * Linux: If somebody using Linux as a daily driver would like to help me set this up, contact me on Discord/IRC.
 
 The only (sane) way to download the repo is through Git. **Even if you already know Git, read the section about submodule setup. Seriously.**
 
@@ -34,15 +38,13 @@ And with that you're done on getting the code!
 
 # Building & Running
 
-First you need to build the resource pack. To do this you need to run the Python script `buildResourcePack.py` with Python. **Note that it only works on Windows.** If you're not on Windows, ask on Discord or IRC for a built version of the pack. We're working on phasing this step out but it's not easy.
+So, because we use Godot for the code, the first thing you need to do is open Godot, and tell it to import the `SS14.Client.Godot` project in the engine. At the bottom of the window, hit "Build Solution" under the "Mono" tab.
 
-Now you can get on to compiling the client and server! Use your flavor of IDE to open the solution file `SpaceStation14.sln` and hit build somewhere. If you have a fresh install of Visual Studio, ensure the "Active Solution Platform" is set to `x86` under Build -> Configuration Manager. Now, all IDEs have a quick and easy run button but the problem is that you need to run *both* the client and server, so you need to run one of those manually.
-
-To run them, you can just run `runclient.bat` and `runserver.bat` on Windows in the main project root. If you're on other operating systems, open a terminal and run `mono SS14.Client.exe` and `mono SS14.Server.exe` inside `bin/Client` and `bin/Server` respectively. Everything *should* work. 
+Now you can get on to compiling the client and server! Use your flavor of IDE to open the solution file `SpaceStation14.sln` (`SpaceStation14Content.sln` if you're working with the content repo) and hit build somewhere. If you have a fresh install of Visual Studio, ensure the platform you're compiling for is set to `x64`. The quick & easy run button in say Visual Studio runs the *server*. To run the client you have to run it through Godot. If the Godot editor is still open you can just hit run in the top right (or F5) and it should all start up. If you don't want to keep Godot open all the time you can directly launch it by invoking the executable like this: `godot.windows.tools.64.mono.exe --path C:/full/path/to/SS14.Client.Godot`
 
 # Contributing to Development
 
-* Join `irc.rizon.net#spacebus` or [join us on Discord](https://discord.gg/t2jac3p). 
+* [Join us on Discord](https://discord.gg/t2jac3p) or join `irc.rizon.net#spacebus`. 
 * Talk to current developers in IRC/Discord.
 * Check out the [Waffle.io board](https://waffle.io/space-wizards/space-station-14) for current work and issues.
 * Check [Module Descriptions](https://github.com/space-wizards/space-station-14/wiki/Module-Descriptions) to get an idea of what each module does.
