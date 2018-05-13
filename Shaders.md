@@ -15,6 +15,17 @@ Every shader needs an ID for it to be referenced by. This can be set through the
 * `light_mode`: The way the object interacts with light. Again equivalent to Godot's, with the values being `normal`, `unshaded` and `light_only`.
 
 For example, the `unshaded` prototype used for computer displays:
-```yml
 
-## The 
+```yml
+- type: shader
+  id: unshaded
+  kind: canvas
+  light_mode: unshaded
+```
+
+
+## The `source` kind:
+
+`source` allows you to load shaders from source code. The source code used here is Godot's shading language, which you can read about [here](https://godot.readthedocs.io/en/3.0/tutorials/shading/shading_language.html).
+
+`source` has one property, `path`, the path to a file containing the actual source code. Right now I settled on `.gdsl` for the file extension of these shaders.
