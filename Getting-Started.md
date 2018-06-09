@@ -43,6 +43,7 @@ So, because we use Godot for the client, the first thing you need to do is open 
 Now you can get on to compiling the client and server! Use your flavor of IDE to open the solution file `SpaceStation14.sln` and hit build somewhere. **Make sure you are compiling for x64, or the game won't run.**
 
 To start the server, you want to launch `SS14.Server`, which you can do from your IDE. If you're using VS, it's probably being dumb and trying to start `SS14.Shared` with the big green run button. To fix that you need to right click the solution at the top of the solution explorer, hit properties and make sure the startup project is set to SS14.Server like so:
+
 ![](https://i.imgur.com/Zo0IqjI.png)
 
 To run the client you have to run it through Godot. If the Godot editor is still open you can just hit run in the top right (or F5) and it should all start up. If you don't want to keep Godot open all the time you can directly launch it by invoking the executable like this: `path_to_godot_executable.exe --path C:/full/path/to/SS14.Client.Godot`
