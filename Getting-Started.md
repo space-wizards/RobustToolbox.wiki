@@ -6,15 +6,13 @@ First you're gonna need some software:
 
 * [Git](https://git-scm.com/) or one of the [many](https://www.sourcetreeapp.com/) [third-party](http://www.syntevo.com/smartgit/) [UIs](https://desktop.github.com/) that make it easier to use.
 * [Python 3.5 or higher](https://www.python.org/). Make sure to install it into your PATH on Windows.
-* [Mono](http://www.mono-project.com/):
-  * On Linux or Windows, Mono **x64** 5.12
-  * On macOS, the current Visual Studio channel (5.10)
+* [Mono](http://www.mono-project.com/) **x64** 5.12:
 * A way to compile the code, your options are (all free):
   * [Visual Studio 2017 **Community**](https://www.visualstudio.com/) on Windows. For a minimal install (Jesus it's large) you're gonna want the C# compiler, C# support, NuGet package manager, MSBuild and .NET 4.5.1 targeting components.
   * [Visual Studio for Mac](https://docs.microsoft.com/en-us/visualstudio/mac/) on macOS.
   * [MonoDevelop](http://www.monodevelop.com/) on Linux
   * Or if your hard drive is full or whatever, you can probably use Mono's command line compiler directly, but you'll have to be a bit tech savvy.
-* [Godot 3.0.3rc3 **with Mono support**](https://godotengine.org/article/dev-snapshot-godot-3-0-3-rc-3).
+* [Godot 3.0.5 **with Mono support**](https://godotengine.org/download).
 
 The only (sane) way to download the repo is through Git. **Even if you already know Git, read the section about submodule setup. Seriously.**
 
