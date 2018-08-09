@@ -12,7 +12,7 @@ First you're gonna need some software:
   * [Visual Studio for Mac](https://docs.microsoft.com/en-us/visualstudio/mac/) on macOS.
   * [MonoDevelop](http://www.monodevelop.com/) on Linux
   * Or if your hard drive is full or whatever, you can probably use Mono's command line compiler directly, but you'll have to be a bit tech savvy.
-* [Godot 3.0.5 **with Mono support**](https://godotengine.org/download).
+* [Godot 3.0.6 **with Mono support**](https://godotengine.org/download).
 
 The only (sane) way to download the repo is through Git. **Even if you already know Git, read the section about submodule setup. Seriously.**
 
