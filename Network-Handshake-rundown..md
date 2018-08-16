@@ -10,3 +10,8 @@ ok, so
 6. SV PlayerManager sends MsgServerInfo back to client
 7. BaseClient.HandleServerInfo receives that message, takes the info and starts up the client PlayerManager
 8. CL PlayerManager.Startup sends a message requesting the player list from the server, it is received by SV PlayerManager.HandlePlayerListReq
+9. player list is composed, sent back inside the MsgPlayerList
+10. CL PlayerManager.HandlePlayerList handles the player list, as well as setting up the rest of CL PlayerManager.LocalPlayer
+11. CL PlayerManager.LocalPlayer.StatusChanged is raised, which ends up calling Baseclient.OnPlayerJoinedServer
+12. Profit
+```
