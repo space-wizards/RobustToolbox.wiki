@@ -1,4 +1,4 @@
-Hi there, I see you're interested in SS14! This is the engine side of things. If you're looking at cool content like items and stuff, this is the wrong place to be! The actual content is in a separate repo [right here](https://github.com/space-wizards/space-station-14-content). This repo is still highly important, but it's not what most people will be looking for.
+# Hi there, I see you're interested in SS14! This is the engine side of things. If you're looking at cool content like items and stuff, this is the wrong place to be! The actual content is in a separate repo [right here](https://github.com/space-wizards/space-station-14-content). This repo is still highly important, but it's not what most people will be looking for.
 
 # Getting set up.
 
