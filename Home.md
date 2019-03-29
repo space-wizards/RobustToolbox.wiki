@@ -1,4 +1,4 @@
-## Welcome to the Space Station 14 GitHub wiki!
+## Welcome to the RobustToolbox GitHub wiki!
 
 For a guide on getting started, see here. — [Getting Started](https://github.com/space-wizards/space-station-14/wiki/Getting-Started)
 
