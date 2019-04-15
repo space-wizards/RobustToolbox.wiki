@@ -2,8 +2,10 @@
 
 This is the repository for the client/server backend for space station 14. 
 
-If you are looking to create your own station/content please see spacewizards/space-station-14
+**If you are looking to create your own station/content please see [space-wizards/space-station-14](https://github.com/space-wizards/space-station-14/wiki)**
 
-For a guide on getting started, see here. — [Getting Started](https://github.com/space-wizards/space-station-14/wiki/Getting-Started)
+Helpful Links:
 
-For terms and acronyms we use in issues and discussions, see here. — [Terms and Acronyms](https://github.com/space-wizards/space-station-14/wiki/Terms-and-Acronyms)
+[Networking/Lidgren](https://github.com/lidgren/lidgren-network-gen3/wiki)
+
+[Terms and Acronyms WIP]()
