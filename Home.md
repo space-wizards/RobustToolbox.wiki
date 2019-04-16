@@ -8,4 +8,6 @@ Helpful Links:
 
 [Networking/Lidgren](https://github.com/lidgren/lidgren-network-gen3/wiki)
 
+[Entity Interpolation](https://www.youtube.com/watch?v=DoexBWfjWUg)
+
 [Terms and Acronyms WIP]()
