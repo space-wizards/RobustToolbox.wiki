@@ -47,7 +47,7 @@ parent
 
 Controls have a position and size. The position is the top left corner of the control, and is relative to the parent control. Controls "expand" down and to the right, so the bottom right corner is position + size. This makes each control a "rectangle" in which it operates. Positions are measured in "virtual" pixels.
 
-Each control has a "minimum size". It is not possible to make the control smaller than this, period. Controls can define a minimum size with logic (for example, the minimum size is dependent on the font size of the text) but you can also specify a "custom" minimum size on every control that is used if it is bigger.
+Each control has a "minimum size". It is not possible to make the control smaller than this, period. Controls can define a minimum size with logic (for example, a button's minimum size is dependent on the font size of its text) but you can also specify a "custom" minimum size on every control that is used if it is bigger.
 
 The UI system would be pretty awful if the position and such of controls didn't change when the parent changed, so we have two "main" ways of automatically laying out controls:
 
