@@ -1,0 +1,4 @@
+### Updating Robust
+It is not feasible to expect compatibility between versions of the engine. The version of Robust to use is based on what the GamePack was built against. Therefore we cannot force/auto update the server or client. We will distribute the engine updates like Minecraft's Forge program, where the launcher pulls the required version for a given GamePack.
+
+It should require no input from the user to do this. Typical use will be the user selecting the server they want to join, the launcher downloading the GamePack from some remote location, the launcher downloading whatever version of the client is needed for the GamePack, and launching the Client to join the server.
