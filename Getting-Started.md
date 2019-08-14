@@ -4,7 +4,6 @@
 
 * [Join us on Discord](https://discord.gg/t2jac3p) or join `irc.rizon.net#spacebus`. 
 * Talk to current developers in IRC/Discord.
-* Check out the [Waffle.io board](https://waffle.io/space-wizards/space-station-14) for current work and issues.
 * Check [Module Descriptions](https://github.com/space-wizards/space-station-14/wiki/Module-Descriptions) to get an idea of what each module does.
 * Reading through [Terms and Acronyms](https://github.com/space-wizards/space-station-14/wiki/Terms-and-Acronyms) will likely help you understand what is happening.
 * Search for [TODOs](https://github.com/space-wizards/space-station-14/wiki/TODO-Task-List) in the code.
