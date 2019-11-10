@@ -1,0 +1,7 @@
+We use `ss14://` and `ss14s://` URIs for describing a server address. Like `byond://` and such.
+
+Both URIs point to the server's API endpoint, replacing `ss14://` and `ss14s://` with `http://` and `https://` respectively. Yes, this means the URIs can contain a path. The public server's URI at the time of writing is `ss14s://builds.spacestation14.io/ss14_server`.
+
+The default port for `ss14s://` is `443`, the same as HTTPS. The default port for `ss14://` is `1212` however. This is so that if you're hosting something on your local machine, 1212 is used as both UDP and TCP port by the server, which is a bit more convenient.
+
+To actually fetch the UDP address of the server for the client to connect to, you should first fetch the `/info` API endpoint for the server. So for `ss14s://builds.spacestation14.io/ss14_server` you would first fetch `https://builds.spacestation14.io/ss14_server/info`. This returns a JSON object with, among other data, a `connect_address` field. This field is a (nullable) string that contains the UDP address to actually connect to. This is a URI with scheme `udp://` like `udp://server.spacestation14.io`. If `connect_address` is null however, the connection address is the same as the main URI. So if you connect via `ss14://example.com`, the address is `udp://example.com`. The port is also copied, but always defaults to `1212` (so, not `443` for `ss14s://`)
