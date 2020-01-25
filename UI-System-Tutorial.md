@@ -1,5 +1,3 @@
-First of all, the UI system is based on [Godot's](https://godot.readthedocs.io/en/3.1/tutorials/gui/index.html), however Godot's is woefully lacking in a ton of areas, and we are rapidly developing differences, so this guide is better for our purposes.
-
 This guide should cover the basics of the UI system. You are encouraged to look at the list of existing controls and "how other things do it" after reading this.
 
 # Meet The Control
@@ -49,32 +47,29 @@ Controls have a position and size. The position is the top left corner of the co
 
 Each control has a "minimum size". It is not possible to make the control smaller than this, period. Controls can define a minimum size with logic (for example, a button's minimum size is dependent on the font size of its text) but you can also specify a "custom" minimum size on every control that is used if it is bigger.
 
-The UI system would be pretty awful if the position and such of controls didn't change when the parent changed, so we have two "main" ways of automatically laying out controls:
+For the most part, actually laying out controls and positions is fully automatic. You usually do not have to mess around with exact pixel positions and sizes directly, because there are many "containers" that handle layout for you. You just go "I need these sequentially" and the positions and sizes are figured out automatically. 
 
-## Anchors And Margins
+By default, a control will inherit the minimum size of its children, and those children will inherit the layout of their parent. Both of these behaviors are controlled by the parent in question and can be overriden.
 
-With anchors and margins, the size and relative position of a control is based purely on the size of the parent. The position of each side (top, left, right, bottom) of the control's rect is specified as a ratio of the parent's respective axis (anchor) and an offset (margin). For top and bottom this is the height of the parent, and analogous for horizontal.
+Calculations of minimum size can be overriden with `CalculateMinimumSize()`, and layout of children by a control can be overriden by `LayoutUpdateOverride()`.
 
-More clearly, if we set the left anchor and margin to 0.5 and 0 respectively, the left side of the the control will be perfectly in the middle of its parent. If you change the margin to 10, it will be 10 virtual pixels to the right of said center.
+## Common Container Types
 
-Illustrated (NOT TO SCALE):
+Here are some common and useful container types we define by default to help you in your UI design endeavors. They can also be good examples of 
 
-![](https://raw.githubusercontent.com/space-wizards/asset-dump/e56c04338b7984ac17d7f93ceb9643c8e785bb70/docs/ui_tutorial/anchor_layout.png)
+* `VBoxContainer`: Lays out its children sequentially and vertically.
+* `HBoxContainer`: Lays out its children sequentially and horizontally.
+* `GridContainer`: Lays out its children left-to-right in a grid with a specifiable amount of columns.
+* `ScrollContainer`: Displays a scrollbar if its children would be larger than itself.
+* `TabContainer`: Displays each child as a separate, user-selectable tab.
+* `PanelContainer`: Renders a `StyleBox` and then lays out the children inside the content margin of said `StyleBox`.
+* `LayoutContiner`: Lays out its children with manually-specified anchors and margins. This is very useful for HUD-style layouts or manual positioning in general and is documented in detail below.
 
-Now, this is perfect for aligning things in say the main HUD, but for regular windows most things are laid out sequentially in some form of another. While you could do this by just positioning each manually with anchors, this is very tedious and error prone, which brings us to...
-
-## Containers
-
-To put it simply, a `Container` is a control that just lays out its children automatically with some special logic. The most simple of these is the `BoxContainer`, and its implementations `VBoxContainer` and `HBoxContainer`, which lay out things sequantially. These are some incredibly common controls.
-
-`BoxContainer` lay out their children one by one, side by side. `HBoxContainer` works left to right, `VBoxContainer` top to bottom.
-This is used in the above options menu to lay out all the controls one by one automatically. Box containers also make every element have their minimum size, except ones set to expand (see "Size Flags" below)
-
-These containers will also make their own minimum size fit the sum of their children. A `VBoxContainer` with no separation and 3 elements with a minimum height of 10 each will have a total minimum height of 30 (3*10)
+**NOTE:** While there is currently a class called `Container` all of these inherit from, said class does nothing special at the time of writing. There is a historical reason for this parent class 
 
 ### Size Flags
 
-*Size Flags* are flags that control how a container should lay out a control. Size flags are separate for horizontal and vertical. As the name implies, they can be mixed and matched (toa degree).
+*Size Flags* are flags that control how a container should lay out a control. Size flags are separate for horizontal and vertical. As the name implies, they can be mixed and matched (to a degree).
 
 There are 5 "useful" size flags:
 
@@ -89,3 +84,17 @@ As you may be able to guess, `Fill`, `ShrinkCenter`, `ShrinkEnd` and `None` are 
 It should be noted that behavior of these can be quite unexpected in a lot of controls. For example, if a `VBoxContainer` has a single child set to `Fill`, that child will not be the full size of the `VBoxContainer`. In this case you want to mark the control as `FillExpand`. As such, `Fill` and the shrink parameters all behave the same on a box container too. They behave differently when combined with `Expand` however. To align a control to the end of a box container, you can you `ShrinkEnd` and `Expand` together, for example.
 
 If two siblings have `Expand`, their area will be shared in accordance to their `SizeFlagsStretchRatio`. If they both have it at 1, they will each get the same area. If A has it at 3 and B at 1, A will get 3/4th of the area, and B 1/4th.
+
+## `LayoutContainer`
+
+`LayoutContainer` uses anchors and margins for each edge of the control to calculate positioning and size.
+
+With anchors and margins, the size and relative position of a control is based purely on the size of the parent. The position of each side (top, left, right, bottom) of the control's rect is specified as a ratio of the parent's respective axis (anchor) and an offset (margin). For top and bottom this is the height of the parent, and analogous for horizontal.
+
+More clearly, if we set the left anchor and margin to 0.5 and 0 respectively, the left side of the the control will be perfectly in the middle of its parent. If you change the margin to 10, it will be 10 virtual pixels to the right of said center.
+
+Illustrated (NOT TO SCALE):
+
+![](https://raw.githubusercontent.com/space-wizards/asset-dump/e56c04338b7984ac17d7f93ceb9643c8e785bb70/docs/ui_tutorial/anchor_layout.png)
+
+There is also `GrowDirection` for both the vertical and horizontal access. This controls what should happen if the margins and anchors dictate a size smaller than the minimum size. By default this is `End` which makes the control expand to the bottom left to reach minimum size. There is also `Begin` for top left and `Center` for "both equally".
