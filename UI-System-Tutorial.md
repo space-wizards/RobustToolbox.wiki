@@ -55,7 +55,7 @@ Calculations of minimum size can be overriden with `CalculateMinimumSize()`, and
 
 ## Common Container Types
 
-Here are some common and useful container types we define by default to help you in your UI design endeavors. They can also be good examples of 
+Here are some common and useful container types we define by default to help you in your UI design endeavors. They can also be good examples of how to implement your own custom layout.
 
 * `VBoxContainer`: Lays out its children sequentially and vertically.
 * `HBoxContainer`: Lays out its children sequentially and horizontally.
