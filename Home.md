@@ -1,8 +1,7 @@
 ## Welcome to the RobustToolbox GitHub wiki!
+**We're moving our wiki into [HackMD](https://hackmd.io/@ss14/docs), go check it! [Overview on technical documentation on HackMD.](https://hackmd.io/@ss14/docs/%2F%40ss14%2Ftechnical-documentation-overview)**
 
 This is the repository for the client/server backend for space station 14. 
-
-**If you are looking to create your own station/content please see [space-wizards/space-station-14](https://github.com/space-wizards/space-station-14/wiki)**
 
 Helpful Links:
 
